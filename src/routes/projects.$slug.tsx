@@ -57,7 +57,7 @@ function CaseStudy() {
               </motion.h1>
               <p className="mt-6 max-w-xl text-lg text-muted-foreground">{p.overview}</p>
               <div className="mt-6 flex flex-wrap gap-2">
-                {p.tags.map((t) => (
+                {p.tags.map((t: string) => (
                   <span key={t} className="rounded-full bg-secondary/70 px-3 py-1 text-xs text-muted-foreground">{t}</span>
                 ))}
               </div>
