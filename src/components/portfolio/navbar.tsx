@@ -41,11 +41,7 @@ export function Navbar() {
             <span className="relative flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-primary-glow font-display font-bold text-primary-foreground shadow-glow">
               A
             </span>
-            <span className="hidden font-display text-base font-semibold sm:inline">Ayo<span className="text-muted-foreground">.design</span></span>
-          </Link>
-
-          <nav className="hidden items-center gap-1 md:flex">
-            {links.map((l) => (
+              <span className="hidden font-display text-base font-semibold sm:inline">Abel</span>
               <Link
                 key={l.to}
                 to={l.to}

@@ -6,9 +6,9 @@ import { Coffee, Sparkles, GraduationCap, Zap } from "lucide-react";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About — Ayo Adekunle" },
+      { title: "About — Abel" },
       { name: "description", content: "Six years designing mobile products across three continents. Story, timeline, and philosophy." },
-      { property: "og:title", content: "About — Ayo Adekunle" },
+      { property: "og:title", content: "About — Abel" },
       { property: "og:description", content: "Designer, storyteller, systems thinker." },
       { property: "og:url", content: "/about" },
     ],

@@ -12,7 +12,7 @@ export const Route = createFileRoute("/projects/$slug")({
     return { project };
   },
   head: ({ loaderData }) => {
-    if (!loaderData) return { meta: [{ title: "Case study — Ayo Adekunle" }, { name: "robots", content: "noindex" }] };
+    if (!loaderData) return { meta: [{ title: "Case study — Abel" }, { name: "robots", content: "noindex" }] };
     const { project } = loaderData;
     return {
       meta: [

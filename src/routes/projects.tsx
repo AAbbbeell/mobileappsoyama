@@ -9,9 +9,9 @@ import { projects } from "@/lib/portfolio-data";
 export const Route = createFileRoute("/projects")({
   head: () => ({
     meta: [
-      { title: "Projects — Ayo Adekunle" },
+      { title: "Projects — Abel" },
       { name: "description", content: "Selected mobile product design work — case studies, apps, and design systems." },
-      { property: "og:title", content: "Projects — Ayo Adekunle" },
+      { property: "og:title", content: "Projects — Abel" },
       { property: "og:description", content: "Selected mobile product design work." },
       { property: "og:url", content: "/projects" },
     ],

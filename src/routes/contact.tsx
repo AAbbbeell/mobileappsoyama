@@ -7,9 +7,9 @@ import { Send, Mail, Linkedin, Dribbble, Instagram, CheckCircle2 } from "lucide-
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact — Ayo Adekunle" },
+      { title: "Contact — Abel" },
       { name: "description", content: "Let's build something amazing. Send a project brief or say hello." },
-      { property: "og:title", content: "Contact — Ayo Adekunle" },
+      { property: "og:title", content: "Contact — Abel" },
       { property: "og:description", content: "Let's build something amazing." },
       { property: "og:url", content: "/contact" },
     ],
@@ -86,8 +86,8 @@ function ContactPage() {
             <div className="rounded-3xl border border-border bg-card p-6">
               <p className="text-xs uppercase tracking-widest text-muted-foreground">Direct</p>
               <div className="mt-4 space-y-3 text-sm">
-                <a href="mailto:hello@ayo.design" className="flex items-center gap-3 hover:text-foreground text-muted-foreground">
-                  <Mail className="h-4 w-4 text-primary" /> hello@ayo.design
+                <a href="mailto:hello@abel.design" className="flex items-center gap-3 hover:text-foreground text-muted-foreground">
+                  <Mail className="h-4 w-4 text-primary" /> hello@abel.design
                 </a>
                 <p className="flex items-center gap-3 text-muted-foreground">
                   <span className="h-4 w-4 rounded-full bg-primary/20" /> +234 (0) 800 000 0000

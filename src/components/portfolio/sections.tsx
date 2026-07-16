@@ -200,7 +200,7 @@ export function AboutSnippet() {
         >
           <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-border shadow-elegant" style={{ background: "linear-gradient(160deg, oklch(0.62 0.22 285), oklch(0.75 0.2 320))" }}>
             <div className="absolute inset-0 grid place-items-center">
-              <span className="font-display text-[10rem] font-bold text-white/20">Ayo</span>
+              <span className="font-display text-[10rem] font-bold text-white/20">Abel</span>
             </div>
             <div className="absolute inset-x-0 bottom-0 p-6">
               <div className="glass rounded-2xl p-4">
@@ -327,8 +327,8 @@ export function ContactCta() {
               >
                 Start a project <ArrowRight className="h-4 w-4" />
               </Link>
-              <a href="mailto:hello@ayo.design" className="inline-flex items-center gap-2 rounded-full border border-border px-6 py-3.5 text-sm font-semibold hover:border-primary">
-                <Mail className="h-4 w-4" /> hello@ayo.design
+              <a href="mailto:hello@abel.design" className="inline-flex items-center gap-2 rounded-full border border-border px-6 py-3.5 text-sm font-semibold hover:border-primary">
+                <Mail className="h-4 w-4" /> hello@abel.design
               </a>
             </div>
             <p className="mt-8 flex items-center justify-center gap-2 text-xs text-muted-foreground">

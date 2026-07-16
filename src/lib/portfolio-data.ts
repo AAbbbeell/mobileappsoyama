@@ -136,7 +136,7 @@ export const process = [
 ];
 
 export const testimonials = [
-  { name: "Amaka Ojo", role: "Founder", company: "Campus Mart", quote: "Ayo shipped an interface our users genuinely love. Every screen felt considered.", rating: 5 },
+  { name: "Amaka Ojo", role: "Founder", company: "Campus Mart", quote: "Abel shipped an interface our users genuinely love. Every screen felt considered.", rating: 5 },
   { name: "David Chen", role: "PM", company: "FitTrack", quote: "The design work moved our activation from 34% to 71%. Rare talent.", rating: 5 },
   { name: "Sarah Kim", role: "CTO", company: "Smart Clinic", quote: "Handoff was flawless. Design tokens, states, edge cases — all covered.", rating: 5 },
   { name: "Tunde Bello", role: "CEO", company: "EduConnect", quote: "Rare mix of taste and rigor. Would hire again in a heartbeat.", rating: 5 },

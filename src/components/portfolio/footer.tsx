@@ -8,7 +8,7 @@ export function Footer() {
         <div>
           <Link to="/" className="flex items-center gap-2">
             <span className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-primary to-primary-glow font-display font-bold text-primary-foreground">A</span>
-            <span className="font-display text-lg font-semibold">Ayo.design</span>
+            <span className="font-display text-lg font-semibold">Abel</span>
           </Link>
           <p className="mt-4 max-w-xs text-sm text-muted-foreground">
             Designing mobile experiences people love to use.
@@ -27,7 +27,7 @@ export function Footer() {
           <p className="font-display text-sm font-semibold text-muted-foreground">Elsewhere</p>
           <div className="mt-4 flex gap-3">
             {[
-              { icon: Mail, href: "mailto:hello@ayo.design", label: "Email" },
+              { icon: Mail, href: "mailto:hello@abel.design", label: "Email" },
               { icon: Linkedin, href: "#", label: "LinkedIn" },
               { icon: Dribbble, href: "#", label: "Dribbble" },
               { icon: Instagram, href: "#", label: "Instagram" },
@@ -45,7 +45,7 @@ export function Footer() {
         </div>
       </div>
       <div className="mx-auto mt-12 flex max-w-7xl flex-col items-center justify-between gap-4 border-t border-border px-6 pt-6 text-xs text-muted-foreground sm:flex-row">
-        <p>© {new Date().getFullYear()} Ayo Adekunle. Crafted with care.</p>
+        <p>© {new Date().getFullYear()} Abel. Crafted with care.</p>
         <p>Available for freelance · Lagos / Remote</p>
       </div>
     </footer>

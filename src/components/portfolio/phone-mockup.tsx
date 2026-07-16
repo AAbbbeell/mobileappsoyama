@@ -36,7 +36,7 @@ function DefaultScreen({ color }: { color: string }) {
       <div className="flex items-center justify-between text-white/90">
         <div>
           <p className="text-xs opacity-70">Good morning</p>
-          <p className="font-display text-lg font-semibold">Hello, Ayo</p>
+          <p className="font-display text-lg font-semibold">Hello, Abel</p>
         </div>
         <div className="h-9 w-9 rounded-full bg-white/20" />
       </div>
