@@ -24,7 +24,7 @@ export function Footer() {
           </ul>
         </div>
         <div>
-          <p className="font-display text-sm font-semibold text-muted-foreground">Elsewhere</p>
+          <p className="font-display text-sm font-semibold text-muted-foreground">Connect with me on my socials</p>
           <div className="mt-4 flex gap-3">
             {[
               { icon: Mail, href: "mailto:hello@abel.design", label: "Email" },
@@ -45,8 +45,8 @@ export function Footer() {
         </div>
       </div>
       <div className="mx-auto mt-12 flex max-w-7xl flex-col items-center justify-between gap-4 border-t border-border px-6 pt-6 text-xs text-muted-foreground sm:flex-row">
-        <p>© {new Date().getFullYear()} Abel. Crafted with care.</p>
-        <p>Available for freelance · Lagos / Remote</p>
+        <p>© {new Date().getFullYear()} ABCONNECT.</p>
+        <p>Available for freelance · Ondo / Remote</p>
       </div>
     </footer>
   );

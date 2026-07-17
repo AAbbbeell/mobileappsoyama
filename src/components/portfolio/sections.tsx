@@ -198,10 +198,12 @@ export function AboutSnippet() {
           viewport={{ once: true }}
           className="relative"
         >
-          <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-border shadow-elegant" style={{ background: "linear-gradient(160deg, oklch(0.62 0.22 285), oklch(0.75 0.2 320))" }}>
-            <div className="absolute inset-0 grid place-items-center">
-              <span className="font-display text-[10rem] font-bold text-white/20">Abel</span>
-            </div>
+          <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-border shadow-elegant">
+            <img
+              src="/abel.jpeg"
+              alt="Abel"
+              className="h-full w-full object-cover"
+            />
             <div className="absolute inset-x-0 bottom-0 p-6">
               <div className="glass rounded-2xl p-4">
                 <p className="text-xs uppercase tracking-widest text-muted-foreground">Currently</p>
