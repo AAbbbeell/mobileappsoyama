@@ -13,6 +13,7 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { Navbar } from "@/components/portfolio/navbar";
 import { Footer } from "@/components/portfolio/footer";
 import { BackToTop } from "@/components/portfolio/back-to-top";
+import { PageTransition } from "@/components/portfolio/page-transition";
 
 function NotFoundComponent() {
   return (
@@ -111,7 +112,9 @@ function RootComponent() {
       <div className="noise-overlay" />
       <Navbar />
       <main className="relative">
-        <Outlet />
+        <PageTransition>
+          <Outlet />
+        </PageTransition>
       </main>
       <Footer />
       <BackToTop />
