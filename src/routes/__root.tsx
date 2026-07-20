@@ -12,9 +12,8 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { Navbar } from "@/components/portfolio/navbar";
 import { Footer } from "@/components/portfolio/footer";
-import { CustomCursor } from "@/components/portfolio/custom-cursor";
-import { ScrollProgress } from "@/components/portfolio/scroll-progress";
 import { BackToTop } from "@/components/portfolio/back-to-top";
+import { PageTransition } from "@/components/portfolio/page-transition";
 
 function NotFoundComponent() {
   return (
@@ -111,11 +110,11 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       <div className="noise-overlay" />
-      <ScrollProgress />
-      <CustomCursor />
       <Navbar />
       <main className="relative">
-        <Outlet />
+        <PageTransition>
+          <Outlet />
+        </PageTransition>
       </main>
       <Footer />
       <BackToTop />
