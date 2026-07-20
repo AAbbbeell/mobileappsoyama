@@ -7,7 +7,7 @@ export function Footer() {
       <div className="mx-auto grid max-w-7xl gap-10 px-6 md:grid-cols-3">
         <div>
           <Link to="/" className="flex items-center gap-2">
-            <span className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-primary to-primary-glow font-display font-bold text-primary-foreground">A</span>
+            <img src="/abel.jpeg" alt="Abel" className="h-10 w-10 rounded-xl object-cover" />
             <span className="font-display text-lg font-semibold">Abel</span>
           </Link>
           <p className="mt-4 max-w-xs text-sm text-muted-foreground">

@@ -38,9 +38,7 @@ export function Navbar() {
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-6">
         <div className={`flex flex-1 items-center justify-between gap-4 rounded-full px-5 py-3 transition-all duration-500 ${scrolled ? "glass shadow-elegant" : ""}`}>
           <Link to="/" className="flex items-center gap-2 group">
-            <span className="relative flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-primary-glow font-display font-bold text-primary-foreground shadow-glow">
-              A
-            </span>
+            <img src="/abel.jpeg" alt="Abel" className="h-9 w-9 rounded-xl object-cover shadow-glow" />
             <span className="hidden font-display text-base font-semibold sm:inline">Abel</span>
           </Link>
 
